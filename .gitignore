@@ -1,0 +1,24 @@
+# Excel dosyaları
+*.xlsx
+*.xlsm
+*.xls
+*.xlsb
+
+# Geçici dosyalar
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+*.tmp
+*.temp
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+
